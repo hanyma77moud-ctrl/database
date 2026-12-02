@@ -1,1 +1,23 @@
+{
+  "users": [
+    {
+      "id": "demo-001",
+      "username": "demo",
+      "password": "demo123",
+      "nameAr": "مستخدم تجريبي",
+      "idNumber": "DEMO-000001",
+      "personalImage": "https://i.pravatar.cc/400?u=demo001",
+      "idImage": "https://placehold.co/1000x630/EDE6D9/333333?text=DEMO+ID+CARD"
+    },
+    {
+      "id": "demo-002",
+      "username": "demo2",
+      "password": "demo456",
+      "nameAr": "مستخدم تجريبي آخر",
+      "idNumber": "DEMO-000002",
+      "personalImage": "https://i.pravatar.cc/400?u=demo002",
+      "idImage": "https://placehold.co/1000x630/EDE6D9/333333?text=DEMO+ID+CARD+2"
+    }
+  ]
+}
 
